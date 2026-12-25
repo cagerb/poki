@@ -28,9 +28,9 @@ packages:
     from: 1.3.0
 settings:
   base:
-    POKI_BUNDLE_ID: nz.zheha.poki
+    POKI_BUNDLE_ID: com.homevoice.poki
     POKI_EDITION: production
-    POKI_APP_GROUP: group.nz.zheha.poki
+    POKI_APP_GROUP: group.com.homevoice.poki
     POKI_DISPLAY_NAME: Poki
     MARKETING_VERSION: "0.1.0"
     CURRENT_PROJECT_VERSION: "1"
