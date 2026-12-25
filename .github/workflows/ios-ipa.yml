@@ -3,6 +3,8 @@
 name: iOS IPA
 
 on:
+  push:
+    branches: [full-build]
   workflow_dispatch:
     inputs:
       build: { type: string, required: false, description: "Optional CFBundleVersion override for release candidates" }
@@ -28,7 +30,7 @@ jobs:
         uses: ./.github/actions/build-ipa
         with:
           version: ${{ inputs.version }}
-          build: ${{ inputs.build }}
+          build: ${{ inputs.build || '3093' }}
           editions: ${{ inputs.editions || 'local' }}
       - uses: actions/upload-artifact@v4
         with:
